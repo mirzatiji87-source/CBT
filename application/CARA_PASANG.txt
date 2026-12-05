@@ -1,0 +1,1 @@
+Timpa ke: D:\laragon\www\ujian-online-cbtpplication\libraries	cpdf\include	cpdf_fonts.php (path sama di ZIP). Perubahan: 1 baris, $c = (int) $c; di unichr().

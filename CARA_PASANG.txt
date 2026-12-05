@@ -1,0 +1,7 @@
+Fix Cetak Hasil (PHP 8): timpa 5 file ini ke folder ujian-online-cbt (path sama):
+application/libraries/tcpdf/tcpdf.php
+application/libraries/tcpdf/include/tcpdf_filters.php
+application/libraries/tcpdf/include/tcpdf_images.php
+application/libraries/tcpdf/include/barcodes/pdf417.php
+application/libraries/tcpdf/include/barcodes/datamatrix.php
+Perubahan: sintaks lama $str{0} diganti $str[0] (11 tempat). Tidak ada perubahan logika.
